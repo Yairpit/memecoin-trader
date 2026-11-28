@@ -1,5 +1,5 @@
 {
- "cash": 129803.98469148781,
+ "cash": 129814.91432129308,
  "positions": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "trader": "pointfarmcap",
@@ -54,24 +54,6 @@
    "entry_price": 0.02082470189701897,
    "trader_price": 0.024884609885126616,
    "opened": 1794358242.5971167
-  },
-  "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh": {
-   "trader": "trader3",
-   "symbol": "WBTC",
-   "tokens": 6.074537119926316e-05,
-   "cost_usd": 4.0,
-   "entry_price": 65190.15230000001,
-   "trader_price": 63369.70965900125,
-   "opened": 1795448360.5784118
-  },
-  "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g": {
-   "trader": "trader3",
-   "symbol": "HYPE",
-   "tokens": 0.12521283811023473,
-   "cost_usd": 8.0,
-   "entry_price": 63.2523,
-   "trader_price": 61.65862186074375,
-   "opened": 1795662251.0738697
   },
   "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb": {
    "trader": "trader3",
@@ -2473,12 +2455,32 @@
    "proceeds": 0.29348774263677363,
    "pnl": -0.015782526589699253,
    "reason": "SELL"
+  },
+  {
+   "time": "2026-11-28 21:29:01",
+   "trader": "trader3",
+   "symbol": "WBTC",
+   "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+   "cost": 4.0,
+   "proceeds": 3.4577988577766203,
+   "pnl": -0.5422011422233797,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-11-28 21:29:01",
+   "trader": "trader3",
+   "symbol": "HYPE",
+   "mint": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+   "cost": 8.0,
+   "proceeds": 7.471830947491237,
+   "pnl": -0.5281690525087628,
+   "reason": "SELL"
   }
  ],
  "last_sig": {
-  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "35ZCDKGgEFrRoUFtMNqSVkn8RWhVvTYYfWK6ZRSYtgume7mYoqbsKeXJBhmgd38Ld4yQTwDVqnrAjWpSDFzwi6wo",
+  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "4H5RTX5nxVvwv3JzU94KfVX8JnCVm4oBHwhGfwWABMYRXYVjhDepd6sUDaqK3WLHsNLyTTUY84xY1AeJEHJKuNHU",
   "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "3uXfxupUSDoXRer6tAZaKmssdcZsNVbC8hwNQUj8EaCWxgx2kvnf4Q6donwtyCTP2m4BDEJzfUiBBwGBYi8qVVjG",
-  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "4FWmw9McgEbRKbCRXUnUwVcFmqQj9GXaBG5i69saVK7fzZ7BhCSnd9WhX8XP4HfEEnu4NUBesvLfnGM4HGLwB3Kc"
+  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "5q4bZFf4J53HPcJed775u5XyjnrZvvgKsekkje4gNsztFe8tNU7jtBHEKAtNFn8p1KR8Be89TxDiagtCiXvtAsnR"
  },
  "wants": {}
 }
