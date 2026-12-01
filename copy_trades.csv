@@ -293,3 +293,4 @@ time,trader,event,mint,symbol,usd,price,trader_price,slip_vs_trader_pct,pnl_usd,
 2026-11-29 03:13:26,Rowdy,BUY,22xfCgu2A8mp8q7YjppsiChfHuvSJZPtSDEJbnWxpump,Solve,4.0,5.35909e-05,0.00010129172921659816,-47.09,,
 2026-11-30 23:54:14,pointfarmcap,SELL,HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR,ZCAT,0.4669,0.0220966,,,0.0224,5.05
 2026-11-30 23:54:16,pointfarmcap,SELL,HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR,ZCAT,0.4162,0.0220966,,,0.02,5.05
+2026-12-01 01:54:04,pointfarmcap,SELL,HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR,ZCAT,0.3881,0.0199238,,,-0.0216,-5.28
