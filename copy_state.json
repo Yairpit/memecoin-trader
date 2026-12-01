@@ -1,5 +1,5 @@
 {
- "cash": 129814.91432129308,
+ "cash": 129815.79742342273,
  "positions": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "trader": "pointfarmcap",
@@ -49,8 +49,8 @@
   "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR": {
    "trader": "pointfarmcap",
    "symbol": "ZCAT",
-   "tokens": 258.3362428216117,
-   "cost_usd": 5.379775245955971,
+   "tokens": 217.9670297671764,
+   "cost_usd": 4.539098418280109,
    "entry_price": 0.02082470189701897,
    "trader_price": 0.024884609885126616,
    "opened": 1794358242.5971167
@@ -2475,12 +2475,32 @@
    "proceeds": 7.471830947491237,
    "pnl": -0.5281690525087628,
    "reason": "SELL"
+  },
+  {
+   "time": "2026-11-30 23:54:14",
+   "trader": "pointfarmcap",
+   "symbol": "ZCAT",
+   "mint": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
+   "cost": 0.4445043964762004,
+   "proceeds": 0.46693659946681876,
+   "pnl": 0.022432202990618377,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-11-30 23:54:16",
+   "trader": "pointfarmcap",
+   "symbol": "ZCAT",
+   "mint": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
+   "cost": 0.39617243119966095,
+   "proceeds": 0.41616553018002933,
+   "pnl": 0.019993098980368385,
+   "reason": "SELL"
   }
  ],
  "last_sig": {
-  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "2rZ1onFfjq5q2wNFoBBtQFNhhusSwXJMzxEHzqaG8hnZigaozvYcmSioXxpa6HEqqnzaxcEshvTUCPXQAMxtLLi9",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "2Z1c8GcjBUBHvWixQEQzXCXxTTi9uTiZJPRq7MLHAwxWzvrbgm53iMt3aP8M2UzQDENoZTC1LhRSHYdaLNmoDv8",
-  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "5XkKRo9Lj3DFcgQsMVPi7G6YRM5rE2FPvbCQqH8xH9TyPjhFGbbLz8WsqRN6GZWuxZvDybrGgjCF8mGymSLaEAxW"
+  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "45AVvwjZkrAmB81DbGLyo4YdyiAZz91zvrR7dekVzFcMAMwicpVMdrFA429ZQ8uaut1VPagnJN4opELn1BznFCZU",
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "39xBnX5YgBDojaRTnGiVeXgAqWMBAx1dEbNyiSPV4DiqoczVkYuXyouxMBfXt3LHMK1cWJsqXrcyCtVgrL9LxUn8",
+  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "2C8e9ogy1k5QK8fpSdmkssk2vJaJDbo327rtHZvDvxfKiuYYzUvRKMHrJ8EK82bEsDFcg3YQARr4LLkigqromJfc"
  },
  "wants": {}
 }
