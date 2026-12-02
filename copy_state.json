@@ -1,5 +1,5 @@
 {
- "cash": 129800.55651683427,
+ "cash": 129801.22939040547,
  "positions": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "trader": "pointfarmcap",
@@ -49,8 +49,8 @@
   "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR": {
    "trader": "pointfarmcap",
    "symbol": "ZCAT",
-   "tokens": 182.97832269426698,
-   "cost_usd": 3.8104690237246515,
+   "tokens": 150.15907191852102,
+   "cost_usd": 3.127017909836233,
    "entry_price": 0.02082470189701897,
    "trader_price": 0.024884609885126616,
    "opened": 1794358242.5971167
@@ -2542,27 +2542,22 @@
    "proceeds": 0.3709535676491962,
    "pnl": 0.05211256502412587,
    "reason": "SELL"
+  },
+  {
+   "time": "2026-12-02 12:11:53",
+   "trader": "pointfarmcap",
+   "symbol": "ZCAT",
+   "mint": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
+   "cost": 0.6834511138884186,
+   "proceeds": 0.672873571200908,
+   "pnl": -0.010577542687510655,
+   "reason": "SELL"
   }
  ],
  "last_sig": {
-  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "4zsJdZ6i1PzLQHFJZLnyHi5qpFtM3FPS3VMpyqmRBSGEL8MrMqzU9VysTXEn276PLadHvG6pdhPKUzd9KCeMX2YL",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "4nzH6QrZV4Kq47bqifAX93zx2A7fpfZWcKCu913KZ8iGzShyKGEm44JqFUMKX6BPLTNiCceMgNJdNWG2UHC15jrD",
-  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "2ujBPgCzh6KtpYQRuCQbWAhKS2xDJs2CXxZy6MBRL5dAgaNnUJikhhFHA1LE7icetgNrDEB5rBu2qtxeeSicb5jT"
+  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "3DchXVsvtBN5d7hfxVnDu2f9eNDBCpui5t48Ng97CAKaBrkqHmeABXuUxUcqhbNVK4txgkeZRaanx6r9RBJx3oWR",
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "4PXmkzcwxJK8k12Dn1qwXH1RdgHb7ne8NNjHiF6Twb88vqspNdoDsFTCTWAnWjMjLjWzneeBYoHPxdzjKBWXZhgF",
+  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "5hnjRjBF8CrfLzMSxaidBbBMf4R1atEmZLSLSmfudUVgcg5YTwuGWv8Jap5SjgGHxQtrywFEQeVfEpBoZDbhULVJ"
  },
- "wants": {
-  "HuAXPyDWDaMYFKuwQHpqL1oPnj93zdzWmtvFGzCeCUa7": {
-   "trader": "pointfarmcap",
-   "cum": 2000.0,
-   "usd_sum": 2000.0,
-   "tok_sum": 122893.559881,
-   "since": 1796147968.2718525
-  },
-  "AGi2s9zPRPHs3zEDPhPTroumTEXK5ufymYSfEFndCSSW": {
-   "trader": "pointfarmcap",
-   "cum": 2000.0,
-   "usd_sum": 2000.0,
-   "tok_sum": 11498877.863047,
-   "since": 1796149086.008441
-  }
- }
+ "wants": {}
 }
