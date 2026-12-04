@@ -1,5 +1,5 @@
 {
- "cash": 129807.65777066429,
+ "cash": 129803.00598782746,
  "positions": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "trader": "pointfarmcap",
@@ -55,15 +55,6 @@
    "trader_price": 0.024884609885126616,
    "opened": 1794358242.5971167
   },
-  "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb": {
-   "trader": "trader3",
-   "symbol": "SPCX",
-   "tokens": 0.02917926680460502,
-   "cost_usd": 4.0,
-   "entry_price": 135.7128,
-   "trader_price": 132.14620232957895,
-   "opened": 1795746324.0161428
-  },
   "HuAXPyDWDaMYFKuwQHpqL1oPnj93zdzWmtvFGzCeCUa7": {
    "trader": "pointfarmcap",
    "symbol": "MASK",
@@ -73,23 +64,14 @@
    "trader_price": 0.01627424579397517,
    "opened": 1796147968.3394632
   },
-  "TSLAqBbv4CNCnzWFeB7LmydAyEiNMJtve7DYKLpdK4S": {
+  "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh": {
    "trader": "trader3",
-   "symbol": "TSLA",
-   "tokens": 0.009140894422669417,
-   "cost_usd": 4.0,
-   "entry_price": 433.218,
-   "trader_price": 422.0534758636058,
-   "opened": 1796224359.31671
-  },
-  "476MWyHnzcUc2jAnBxdqVBFZpArT3VGGwPsUHjnjA3GC": {
-   "trader": "pointfarmcap",
-   "symbol": "LMEOW",
-   "tokens": 50762.21290194776,
-   "cost_usd": 8.0,
-   "entry_price": 0.00015759754239738904,
-   "trader_price": 0.00011835459044273839,
-   "opened": 1796310914.3913443
+   "symbol": "WBTC",
+   "tokens": 0.00029364606741019803,
+   "cost_usd": 15.0,
+   "entry_price": 50571.0842,
+   "trader_price": 48977.71029302335,
+   "opened": 1796426928.0218124
   }
  },
  "closed": [
@@ -2572,12 +2554,50 @@
    "proceeds": 3.386131560392825,
    "pnl": -0.6138684396071752,
    "reason": "SELL"
+  },
+  {
+   "time": "2026-12-04 22:59:27",
+   "trader": "pointfarmcap",
+   "symbol": "LMEOW",
+   "mint": "476MWyHnzcUc2jAnBxdqVBFZpArT3VGGwPsUHjnjA3GC",
+   "cost": 8.0,
+   "proceeds": 3.1324792029763198,
+   "pnl": -4.86752079702368,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-12-04 23:11:57",
+   "trader": "trader3",
+   "symbol": "SPCX",
+   "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+   "cost": 4.0,
+   "proceeds": 3.651957369091199,
+   "pnl": -0.34804263090880116,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-12-04 23:11:58",
+   "trader": "trader3",
+   "symbol": "TSLA",
+   "mint": "TSLAqBbv4CNCnzWFeB7LmydAyEiNMJtve7DYKLpdK4S",
+   "cost": 4.0,
+   "proceeds": 3.563780591111172,
+   "pnl": -0.43621940888882804,
+   "reason": "SELL"
   }
  ],
  "last_sig": {
   "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "5UashTVQ578A5EL5mjRdtLkRb44sNKbokDNFnoV96Q7fUMer7z2CtrcgE9WnkKTwCb3TLURMyGVVMSfnk2tbum9i",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "3ALm4LR7Ropb7tR1bdaw6enauRtcdBTnBvXR1rnNSbsBB4z1AzxiC97Ndrr56NKCyXSWj5v33zgHh3UV7ktnhQr1",
-  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "4Utp7NJEFPKwLm3xRf31kKRuoxuvMLr32t58syvPXF2umNxVUr9rwcF1X6bAse3BVbxwCPeEbLziMc4hryRnxPm9"
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "5pLJ64LQXbQtGgDNpgSjNRK6rJRcK14F3BAYzx2kvZzqE6e9ws2bKMFLyZzLoBdiV6eJiJEHAXpRhNzRiZdAGt9Y",
+  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "2e2z61hL12FSLZD3QnvCsDHDzZZemkdhsNSs92iE2PveNRftKiuxSd7mEBVUAUaPmqsaqauHtGHV9i5fLZuxQo7p"
  },
- "wants": {}
+ "wants": {
+  "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh": {
+   "trader": "trader3",
+   "cum": 10000.0,
+   "usd_sum": 10000.0,
+   "tok_sum": 0.20417451,
+   "since": 1796426927.9537208
+  }
+ }
 }
