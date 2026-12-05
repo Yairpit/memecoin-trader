@@ -2589,7 +2589,15 @@
  "last_sig": {
   "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "5caG9ZBuG3d3sni2kKpPVQKHofKUsqw8W4m8oqsF4FzQYUAqRQQk4ovPfugLSK8uNua2PnegKpQqqRPXTWHX6cUR",
   "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "3hccpqv3LxjZKHAtPwRBhgiriq26QZsFBKqDDdVi6oNB9yDvUCH9knEue3R35Jzo5xBUuLeKqsxrLHwWMyyRUQK4",
-  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "4hNXsJqXTgYGWwcLSEamH2bio8gKmLsefq13PVNAm3hMNouMJhWSjvbRriMB9MkntLiu59vUxy5cnaH4dYVaewBH"
+  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "2mTMtQxyybcH1B2oA1uyCGMgEGcqeG94UxXkSB7mMxB4pp5uMv7UoRsbBqJkZA8jafwu3BcP58unDzYEKVyUSr7w"
  },
- "wants": {}
+ "wants": {
+  "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh": {
+   "trader": "trader3",
+   "cum": 5000.0,
+   "usd_sum": 5000.0,
+   "tok_sum": 0.11791897999999998,
+   "since": 1796475132.2743642
+  }
+ }
 }
