@@ -2596,17 +2596,9 @@
   }
  ],
  "last_sig": {
-  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "4EyQShbpjYHheBxV8H8E8KCPwP4QtAjPLMhuwHaQTzP5VsgGRGyaVzY8DCkZjwgFgR2bJS4NJpmpwurYUgriviaJ",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "d85S9M6zMtfJW5jaboxpJa4cVYMqKopgPnE4ypZiguYrQ1ftfLnB2xj2UB37uA11Hwn8CRCp2VadujuJxDUjPTE",
-  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "3qHm8wAFeRgPiqQPzFaGHUJkNaYXmRU1qrsF5VMhrA2m6ejebW5Zk15maeqGT2z1JFJQz7Cjca4FK2SjVHNCTp3M"
+  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "2N26Bhfo8xD9To2qwEgfoB3x2HagyYsFb1Gzc5RFb87gdyzrV4pLT2RpcH8HLVvhm4BJ1esM186z6BenMJFSkizG",
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "3UqvmCrPDuLBt6TmjKfmKnCsA9wWuRd1vvoJz3NDHE16LxKAYZFY7moebmJGxckB3z1AKrukHiWXE9QT7mSbhTLB",
+  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "5pb7ub9udogXHeNnG2U1mCkqkkuPb7QoM9EXHyfBazQhXMnWU8MP59pFDeB3THAA25aQYEafku8SLWWRD4CiKxFe"
  },
- "wants": {
-  "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij": {
-   "trader": "trader3",
-   "cum": 3400.0,
-   "usd_sum": 3400.0,
-   "tok_sum": 0.07749445,
-   "since": 1796534286.9004748
-  }
- }
+ "wants": {}
 }
