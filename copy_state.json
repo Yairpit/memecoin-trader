@@ -1,5 +1,5 @@
 {
- "cash": 129795.00598782746,
+ "cash": 129802.9609609389,
  "positions": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "trader": "pointfarmcap",
@@ -72,15 +72,6 @@
    "entry_price": 50571.0842,
    "trader_price": 48977.71029302335,
    "opened": 1796426928.0218124
-  },
-  "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij": {
-   "trader": "trader3",
-   "symbol": "cbBTC",
-   "tokens": 0.0001756786762835333,
-   "cost_usd": 8.0,
-   "entry_price": 45082.3069,
-   "trader_price": 43874.10969430714,
-   "opened": 1796534286.9270337
   }
  },
  "closed": [
@@ -2593,20 +2584,22 @@
    "proceeds": 3.563780591111172,
    "pnl": -0.43621940888882804,
    "reason": "SELL"
+  },
+  {
+   "time": "2026-12-08 03:56:56",
+   "trader": "trader3",
+   "symbol": "cbBTC",
+   "mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+   "cost": 8.0,
+   "proceeds": 7.954973111438536,
+   "pnl": -0.04502688856146442,
+   "reason": "SELL"
   }
  ],
  "last_sig": {
-  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "AnCNY7wnjWgUii8wKs8JAkZEt4TqTbdRGU9ry6cxpBJQPjuuHJs51Jp7Dk7CakGVa1pHfLLovz6Vjk93XCTaARt",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "uvNHLmfBULCUujazih57ZACFYWgpMSR9QLP5AjgdL2zWLphUA8QdFnvNXue7cGtaK1HiEDPemCvSpQyPWwbjwN6",
-  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "AWw16jHfvLxiNUxS5mSJ3MGrWgrTdwT4Gu83ThL8C8LDnxBwKUSSdZqQZjsohqE2XfniKgQ75AaNvXRR7W31ixH"
+  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "2AJovu4vUhRoGMhsC7XTYxYwCWY5JJWR7tsdgWe9VdhDMsuUbdGsXTcLDRPiiUXRCQxhWq4Hu6ed7tESs3YXxSKY",
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "wP7ez83zgLWDbJq8FYXBFSTooLyWVYvFtQK14KF6xKZiSjcczuaUHgfBqM89Yd8y2vFuRMycW3xLviTY6o6eak9",
+  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "pDg2vjdnRmYZz5xi6sZUN9GqnEyssEbpZ3618z3eL45MtURnZoEPy4Tmirk5oSSzcVh9bBXQGBQ6eA1MPUGFBPd"
  },
- "wants": {
-  "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
-   "trader": "pointfarmcap",
-   "cum": 1000.0,
-   "usd_sum": 1000.0,
-   "tok_sum": 20914.979411624372,
-   "since": 1796671557.5709198
-  }
- }
+ "wants": {}
 }
