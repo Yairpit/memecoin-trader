@@ -1,5 +1,5 @@
 {
- "cash": 129802.9609609389,
+ "cash": 129813.21115601952,
  "positions": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "trader": "pointfarmcap",
@@ -64,14 +64,14 @@
    "trader_price": 0.01627424579397517,
    "opened": 1796147968.3394632
   },
-  "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh": {
-   "trader": "trader3",
-   "symbol": "WBTC",
-   "tokens": 0.00029364606741019803,
-   "cost_usd": 15.0,
-   "entry_price": 50571.0842,
-   "trader_price": 48977.71029302335,
-   "opened": 1796426928.0218124
+  "7JzJtTcUwwaWChZ1FUSGqdjKiFRnPbz8fBr5yrGSpump": {
+   "trader": "Rowdy",
+   "symbol": "bob",
+   "tokens": 60157.41189445716,
+   "cost_usd": 4.0,
+   "entry_price": 6.58273e-05,
+   "trader_price": 7.764632452880821e-05,
+   "opened": 1796832505.0992372
   }
  },
  "closed": [
@@ -2594,12 +2594,30 @@
    "proceeds": 7.954973111438536,
    "pnl": -0.04502688856146442,
    "reason": "SELL"
+  },
+  {
+   "time": "2026-12-09 15:58:57",
+   "trader": "trader3",
+   "symbol": "WBTC",
+   "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+   "cost": 15.0,
+   "proceeds": 14.250195080620793,
+   "pnl": -0.7498049193792067,
+   "reason": "SELL"
   }
  ],
  "last_sig": {
-  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "3fXFuK8hvZ3gHiiPRmG2eZAKGeXowFrDus9fthK4MqG149HoBBETLPWfFxCExiGmMoKnWT3HN2kR4psQVqu5ouHj",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "3TE2qYavE7gZoit8Dinqvn7kM5hkfX7ms22oT5ggZNhZrPskhdb2491YAndAfHfh2M8zbhPm2oEd7gpZsCDfzHQH",
-  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "4XNEU5Zw7cn4Fz7keY9tsZ7N8LhJ5Cb7c5kawgQ8Phix1AKKWfFPYi3Z8Wr2Komd12dcm3AzUKS68aRR4XhiVoML"
+  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "49APr6TbR9LMhWxNYaTKFLeEGYoWHoShi7VALKwSqtWyqc7xXi5CsAmvr4QvcRMf2TDYVJUGiZJy2FzYci8HPWsN",
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "3rDX9cFnZ3hYAu654tRD2919pp3wmtYb2FUnBRcM5aAVQaCbazWfC1juSdCiGP8C52EuT1rMXFMgxdjou9D6VWDC",
+  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "4YTxL8iZEPFETRQRxnhvpvxA8oHdMJns6oakyatjAZGaK9ZnVbawQCEXGDKHr5rRitLX8bH48KDhWheyUm4gTFrR"
  },
- "wants": {}
+ "wants": {
+  "7JzJtTcUwwaWChZ1FUSGqdjKiFRnPbz8fBr5yrGSpump": {
+   "trader": "Rowdy",
+   "cum": 2222.0,
+   "usd_sum": 2222.0,
+   "tok_sum": 28616937.292062,
+   "since": 1796832505.0249891
+  }
+ }
 }
