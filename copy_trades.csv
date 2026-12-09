@@ -312,3 +312,4 @@ time,trader,event,mint,symbol,usd,price,trader_price,slip_vs_trader_pct,pnl_usd,
 2026-12-08 03:56:56,trader3,SELL,cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij,cbBTC,7.955,45738.7689,,,-0.045,-0.56
 2026-12-09 15:58:57,trader3,SELL,3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh,WBTC,14.2502,49018.65899999999,,,-0.7498,-5.0
 2026-12-09 16:08:25,Rowdy,BUY,7JzJtTcUwwaWChZ1FUSGqdjKiFRnPbz8fBr5yrGSpump,bob,4.0,6.58273e-05,7.764632452880821e-05,-15.22,,
+2026-12-09 16:48:20,Rowdy,SELL,7JzJtTcUwwaWChZ1FUSGqdjKiFRnPbz8fBr5yrGSpump,bob,2.8186,4.7326299999999994e-05,,,-1.1814,-29.54
