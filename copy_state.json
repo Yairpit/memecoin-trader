@@ -2608,9 +2608,17 @@
   }
  ],
  "last_sig": {
-  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "49DTJAmu5jRdszpZDRNmC6HKidxFxTnnqoA1BVTSrffgExjxgbnNuqZ4YAwX9qZ6LW91A23pfh8Y6xgYrNRwDmuH",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "3rwBqpfpdzLJsneBUiqyHhzQGz2oL88xuKbfAco7idtWCRx3rYZgaKhVkV54hC837SiSjES1rk5rKk53mLffMvjH",
-  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "4YTxL8iZEPFETRQRxnhvpvxA8oHdMJns6oakyatjAZGaK9ZnVbawQCEXGDKHr5rRitLX8bH48KDhWheyUm4gTFrR"
+  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "371582xns39sMJGAmByDg78eD8NoNJfAKH9d6T9XqqTDn6Ed8Ysue5ZncRDegTzG36J5Kmm2xYyuQ19CPNAj1pDn",
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "4PtGYASiWUSzwdK7cuncQVcAxtJLVFbtaSb8kSW75TzvbbFPJ57e5sne5oemWDdterwCFsBL1e7CwVL4vsSzFcb8",
+  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "2n9BUQch5MtZ9c8w4NUt4qJ9k6ihChdkWokEsBQWDUHHRJT1EC2iYRcTry7cY27Egnny1pAcMW1RRJmw3xhKX783"
  },
- "wants": {}
+ "wants": {
+  "22r9JGoWRBYc4Z1pkSFw8p2tdjefS2ZZshw1vr8bBC2K": {
+   "trader": "pointfarmcap",
+   "cum": 1000.0,
+   "usd_sum": 1000.0,
+   "tok_sum": 18369490.479382,
+   "since": 1796878831.8901575
+  }
+ }
 }
