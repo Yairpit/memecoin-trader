@@ -1,5 +1,5 @@
 {
- "cash": 129816.66814027111,
+ "cash": 129808.66814027111,
  "positions": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "trader": "pointfarmcap",
@@ -63,6 +63,15 @@
    "entry_price": 0.0162225,
    "trader_price": 0.01627424579397517,
    "opened": 1796147968.3394632
+  },
+  "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH": {
+   "trader": "Rowdy",
+   "symbol": "MOONCAT",
+   "tokens": 45715.341191138614,
+   "cost_usd": 8.0,
+   "entry_price": 0.000173246,
+   "trader_price": 0.00020139176545803947,
+   "opened": 1796951358.3911777
   }
  },
  "closed": [
@@ -2618,9 +2627,17 @@
   }
  ],
  "last_sig": {
-  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "4sfxY5KDt3WVqgBxUmBfTwpPCnqdjcUomhoffrqEUHwmAt5yqw9nEwDXuLd3oBoPbBdHNNeAhgwxZ7osuwpxXEvz",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "3xPwv4sUsifrh9XuKsjE85e4R9Ac1N2k2PUKdSTPLtd5JvFCiSJorw9AaJiYdxUBHWivV4iW44Qtt1DZyaGC4NZF",
+  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "39WYZbnwLJLShs3ooM4AroadzDUHxZcLdR34kU7xNmFMtaeZ3NrKrJ8m2erpsd3kHLQBL3nWeVmN1oTbSTNPcMAp",
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "m3mYCH2fNjpHAkQjMADLYSVpd8cswTQekVkXmCpCjCDJDkGsyVGKGwFzYT9iypdaArRK7QEkARMmqzfCq3d6C8d",
   "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "4LJubHepx7suxrcdEu6WNakesKo1nij9UkNHwcXwwjvACdwqdQo98qjU6BAKBjAEVTLhpwRE861WHP7ugmGmZGQW"
  },
- "wants": {}
+ "wants": {
+  "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH": {
+   "trader": "Rowdy",
+   "cum": 4444.0,
+   "usd_sum": 4444.0,
+   "tok_sum": 22066443.431253,
+   "since": 1796951358.288241
+  }
+ }
 }
