@@ -1,5 +1,5 @@
 {
- "cash": 129813.13708991634,
+ "cash": 129813.69369245389,
  "positions": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "trader": "pointfarmcap",
@@ -31,8 +31,8 @@
   "22r9JGoWRBYc4Z1pkSFw8p2tdjefS2ZZshw1vr8bBC2K": {
    "trader": "pointfarmcap",
    "symbol": "STONKS",
-   "tokens": 12670.871557942528,
-   "cost_usd": 8.0,
+   "tokens": 7127.365251343216,
+   "cost_usd": 4.500000000000344,
    "entry_price": 0.0006313693547769672,
    "trader_price": 0.0005981142634964325,
    "opened": 1793739452.8734567
@@ -2634,11 +2634,31 @@
    "proceeds": 4.468949645237762,
    "pnl": 2.461111930891414,
    "reason": "SELL"
+  },
+  {
+   "time": "2026-12-13 09:01:39",
+   "trader": "pointfarmcap",
+   "symbol": "STONKS",
+   "mint": "22r9JGoWRBYc4Z1pkSFw8p2tdjefS2ZZshw1vr8bBC2K",
+   "cost": 1.9999999999998035,
+   "proceeds": 0.3264022531989665,
+   "pnl": -1.673597746800837,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-12-13 09:02:04",
+   "trader": "pointfarmcap",
+   "symbol": "STONKS",
+   "mint": "22r9JGoWRBYc4Z1pkSFw8p2tdjefS2ZZshw1vr8bBC2K",
+   "cost": 1.4999999999998528,
+   "proceeds": 0.23020028435071568,
+   "pnl": -1.2697997156491372,
+   "reason": "SELL"
   }
  ],
  "last_sig": {
-  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "ee463Ua7JPrrJ2sDobtm4euoBhxhptHMcr925kEGCJRSHWBpmGZdUquxtzFpyvESdhvZL4AvJYgxiqVt2hAjo43",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "raDz7Ebi3SMLtRNM9vvU5KuupENyesyq9ck3qBtRUitPc1XJ9QbMi84tP72LMZRs3VKCNpqnp41q9jDMFecdZmV",
+  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "2662s7N45xGMgZWP3p95k14U2SZssB8sbt1ey8oBDtvdQWPaM1BPzhKeTErjewbGRGDMSkZRc9dRsyi3AS1H3S7M",
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "3Ry9suESc3gCywqBKvLtU1xA95uN9QyKUwXYTDHu4XVjNEZ2p7bzCSgmPDEoazXHQ1cvMhm33vJWgqbfJRCi71hN",
   "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "58Ebn41vG6jZCfeacDcCNjBmEBiiWdG4e7xFQFhZQ4APc5WW3mVGiaFiYUqAHw55ZxiYX1MS9HyZwgUDqRg1PfDk"
  },
  "wants": {}
