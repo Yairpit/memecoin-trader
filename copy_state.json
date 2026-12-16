@@ -1,5 +1,5 @@
 {
- "cash": 129812.3194718281,
+ "cash": 129813.11029166543,
  "positions": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "trader": "pointfarmcap",
@@ -54,15 +54,6 @@
    "entry_price": 0.02082470189701897,
    "trader_price": 0.024884609885126616,
    "opened": 1794358242.5971167
-  },
-  "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH": {
-   "trader": "Rowdy",
-   "symbol": "MOONCAT",
-   "tokens": 34241.71792016621,
-   "cost_usd": 5.992162285653652,
-   "entry_price": 0.000173246,
-   "trader_price": 0.00020139176545803947,
-   "opened": 1796951358.3911777
   },
   "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": {
    "trader": "pointfarmcap",
@@ -2714,11 +2705,21 @@
    "proceeds": 0.12663923509369857,
    "pnl": -0.12211533579945302,
    "reason": "SELL"
+  },
+  {
+   "time": "2026-12-16 17:50:05",
+   "trader": "Rowdy",
+   "symbol": "MOONCAT",
+   "mint": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+   "cost": 5.992162285653652,
+   "proceeds": 0.7908198373355914,
+   "pnl": -5.201342448318061,
+   "reason": "SELL"
   }
  ],
  "last_sig": {
-  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "2xWcbWpLVsRse1CQUf6AAngURKFHFnrSQVU3XfbEnbVfYL68wk9b3WxaE8vyQ1q6kYxCWcjw748iF8e4dR8qP3qN",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "2yVPLvnCtiUgUvxRs15G9z1p3cvWGaBcYMJBo4iDqzdkJDE6xaeMh2WaWbxwhwcnHyraDVR1ZH3bf7M9qmTPPq1x",
+  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "57eXXfb8iG6yFTB16swPaJDU7mvzUpvscSVAPgztfjpjd2Xp7xX5Yf8CeVkCaCEBHJ1bxwgFyB4WsueW5SRbr66n",
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "Mbo9DePNWn7GkELPizB7qFP83as6pfxHjyoQHpyo8jRcbw3xs86b2gjE3e1CFDRshjDkRxT6WpvjeNZSHNYir1h",
   "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "2MKgRKaSPDnmXVUm9NMqX1MktroRmX9ZSrhpZyviw3DQvvXFScDLshW8CqUmN8r42YFthFZityt2vTERUPuRkZ8z"
  },
  "wants": {
