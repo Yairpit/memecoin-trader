@@ -1,5 +1,5 @@
 {
- "cash": 129811.69689797319,
+ "cash": 129811.82142916329,
  "positions": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "trader": "pointfarmcap",
@@ -49,8 +49,8 @@
   "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR": {
    "trader": "pointfarmcap",
    "symbol": "ZCAT",
-   "tokens": 150.15907191852102,
-   "cost_usd": 3.127017909836233,
+   "tokens": 138.76368836363525,
+   "cost_usd": 2.8897124443035445,
    "entry_price": 0.02082470189701897,
    "trader_price": 0.024884609885126616,
    "opened": 1794358242.5971167
@@ -2664,20 +2664,22 @@
    "proceeds": 2.003205519296915,
    "pnl": -1.2306914562490934,
    "reason": "SELL"
+  },
+  {
+   "time": "2026-12-16 04:55:15",
+   "trader": "pointfarmcap",
+   "symbol": "ZCAT",
+   "mint": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
+   "cost": 0.23730546553268841,
+   "proceeds": 0.12453119009987239,
+   "pnl": -0.11277427543281603,
+   "reason": "SELL"
   }
  ],
  "last_sig": {
-  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "5LQkHpqBiCPg5PuiEvdy4KAfRmzuyoUWmoLm3ioXtUDAjoTQSZZZngQ82n1i3HBb84knNiLeqTkkLYbiSyvbzkZM",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "2EEMbYkN5pDw31MxW4J8q4XYN7cpLsQqfsiVjNL2EE9ASTDpUtSyCYejQ4qT29FGjTyAJCScS3LE2LGN2CwjVrvY",
-  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "2oCtrHTvr4nDKyaerV6jzzwHKWmkakE8sa7n7JMV9UwF6ifJtyymAMMGyABkmkRdvJP73TqhM7rZkqJ7BDgHYEcA"
+  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "4AdaTJLb7B8Zj1RVogT6y4Zv1YFTJDhVrpHMctZY8rhAZHbxNZbGjQFXFrjigTJEkEs6ATdxHtb2wxVVBjinAB2J",
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "59XEcuupc8iUtKBuMQF9zDPyU3XU2uSHvnSijffGWM5CBXp2A4N2XCU2E9pmH6k73NG4ymzqEwSYD9iznvbX7ecU",
+  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "2eFRPtSGF5vBK5616JkgWWSLY1V5VuujiWaEsMwaRS4mebaqRANSwGymrF7h9QkLwarREKJU5Xi4R7JXFWimjUqk"
  },
- "wants": {
-  "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": {
-   "trader": "pointfarmcap",
-   "cum": 1000.0000000000002,
-   "usd_sum": 1000.0000000000002,
-   "tok_sum": 714718.7653720006,
-   "since": 1797345351.7462416
-  }
- }
+ "wants": {}
 }
