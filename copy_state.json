@@ -1,5 +1,5 @@
 {
- "cash": 129807.1411070677,
+ "cash": 129807.37564603779,
  "positions": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "trader": "pointfarmcap",
@@ -67,8 +67,8 @@
   "F6DxCAvktqoKKjQaHgs8AWzo8VRyemGq58TqKnZGzNgh": {
    "trader": "pointfarmcap",
    "symbol": "SNIBBU",
-   "tokens": 6613.8926693577405,
-   "cost_usd": 1.8124871807899934,
+   "tokens": 6129.106834292448,
+   "cost_usd": 1.6796352953103126,
    "entry_price": 0.000271302,
    "trader_price": 0.0002862238965619872,
    "opened": 1797480396.9628012
@@ -2923,12 +2923,22 @@
    "proceeds": 4.351787961494909,
    "pnl": 0.3517879614945416,
    "reason": "SELL"
+  },
+  {
+   "time": "2026-12-18 04:36:36",
+   "trader": "pointfarmcap",
+   "symbol": "SNIBBU",
+   "mint": "F6DxCAvktqoKKjQaHgs8AWzo8VRyemGq58TqKnZGzNgh",
+   "cost": 0.13285188547968077,
+   "proceeds": 0.23453897008877034,
+   "pnl": 0.10168708460908957,
+   "reason": "SELL"
   }
  ],
  "last_sig": {
   "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "33HsVnV8ZNPPjnJSsY1gHhjYtCi6rVG1SZnRP7tb3CyQ3DDMPSjZUas5NBgzBHkiaQ6scNuN5HyWy3bptWrpkjmR",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "2J6Wxmnc4YcyP75Tf7hHHpEpwLgwEfeMswSXHCCrqq6ioBJmh91jf6r5RvV5tWCxHbRGsGzY36gEtqyxBa3hUmMW",
-  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "5zQSDUtWxZpJVkkcsVaG7PQGdUFZx7eBcymaw47FZobXTWjx1pHsHPHdzCY6gNKABU9sNJDdrDfcRuMNYhDf8Yn4"
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "6tKLQ4eTa7NxrqMNmBZd3dRETPMVFoCWpCQHZtDM6TByx9MdrjxeW7Hc81SMQiJELQRnZn51pfcmu1MmPKkJ7ck",
+  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "5JZQJ6ZjoN6nejF1vR9nXnxwQPtXpapHzcPsqZcmNpH2dWArMhLUfr8e24XYJbbq6CowWqxpuCK4uNCoEPhcb8Rb"
  },
  "wants": {
   "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": {
@@ -2940,9 +2950,9 @@
   },
   "EYEtN5XiTr65cEevKDCDciJY3Fi6PikeoKgrkTfLeBhg": {
    "trader": "pointfarmcap",
-   "cum": 697.3568802002159,
-   "usd_sum": 697.3568802002159,
-   "tok_sum": 5572133.451979546,
+   "cum": 508.3731656660319,
+   "usd_sum": 508.3731656660319,
+   "tok_sum": 4062085.286493685,
    "since": 1797551370.8631244
   }
  }
