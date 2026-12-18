@@ -1,5 +1,5 @@
 {
- "cash": 129797.35264411721,
+ "cash": 129797.90172939509,
  "positions": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "trader": "pointfarmcap",
@@ -67,8 +67,8 @@
   "F6DxCAvktqoKKjQaHgs8AWzo8VRyemGq58TqKnZGzNgh": {
    "trader": "pointfarmcap",
    "symbol": "SNIBBU",
-   "tokens": 8130.861290379733,
-   "cost_usd": 2.2282009391945476,
+   "tokens": 7079.34471978289,
+   "cost_usd": 1.9400407890571083,
    "entry_price": 0.000271302,
    "trader_price": 0.0002862238965619872,
    "opened": 1797480396.9628012
@@ -2872,11 +2872,31 @@
    "proceeds": 0.5779549349275603,
    "pnl": 0.2596149026799068,
    "reason": "SELL"
+  },
+  {
+   "time": "2026-12-18 01:54:25",
+   "trader": "pointfarmcap",
+   "symbol": "SNIBBU",
+   "mint": "F6DxCAvktqoKKjQaHgs8AWzo8VRyemGq58TqKnZGzNgh",
+   "cost": 0.14991369680065011,
+   "proceeds": 0.28966578755976147,
+   "pnl": 0.13975209075911135,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-12-18 02:26:15",
+   "trader": "pointfarmcap",
+   "symbol": "SNIBBU",
+   "mint": "F6DxCAvktqoKKjQaHgs8AWzo8VRyemGq58TqKnZGzNgh",
+   "cost": 0.1382464533367891,
+   "proceeds": 0.2594194903239344,
+   "pnl": 0.12117303698714532,
+   "reason": "SELL"
   }
  ],
  "last_sig": {
   "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "33HsVnV8ZNPPjnJSsY1gHhjYtCi6rVG1SZnRP7tb3CyQ3DDMPSjZUas5NBgzBHkiaQ6scNuN5HyWy3bptWrpkjmR",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "45xisJgighNU9FY2dui5XXLUA3uTwivQcbrr5u4R78PxCkhDUQyBsZkJsQCdqkz3BrGwQwpVbNdDArn7JDPoPfmg",
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "37XvRwBtrQ5of91FDq31kLkeyVsaBs4q4oir3PvHb9o6GGjdjHkRkGaphdohRvCsa8K8gww6z23tCoJUPFJ7ji6D",
   "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "5zQSDUtWxZpJVkkcsVaG7PQGdUFZx7eBcymaw47FZobXTWjx1pHsHPHdzCY6gNKABU9sNJDdrDfcRuMNYhDf8Yn4"
  },
  "wants": {
@@ -2889,9 +2909,9 @@
   },
   "EYEtN5XiTr65cEevKDCDciJY3Fi6PikeoKgrkTfLeBhg": {
    "trader": "pointfarmcap",
-   "cum": 2000.000000000001,
-   "usd_sum": 2000.000000000001,
-   "tok_sum": 15980722.66923,
+   "cum": 774.8409780001895,
+   "usd_sum": 774.8409780001895,
+   "tok_sum": 6191259.391087982,
    "since": 1797551370.8631244
   },
   "6XhzSy3VTTkwqMUSQsStM3ncGy6ozcPnzLVmv4HZ64cC": {
