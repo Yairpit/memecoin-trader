@@ -1,5 +1,5 @@
 {
- "cash": 129797.90172939509,
+ "cash": 129807.1411070677,
  "positions": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "trader": "pointfarmcap",
@@ -67,8 +67,8 @@
   "F6DxCAvktqoKKjQaHgs8AWzo8VRyemGq58TqKnZGzNgh": {
    "trader": "pointfarmcap",
    "symbol": "SNIBBU",
-   "tokens": 7079.34471978289,
-   "cost_usd": 1.9400407890571083,
+   "tokens": 6613.8926693577405,
+   "cost_usd": 1.8124871807899934,
    "entry_price": 0.000271302,
    "trader_price": 0.0002862238965619872,
    "opened": 1797480396.9628012
@@ -81,15 +81,6 @@
    "entry_price": 0.00015635400000000001,
    "trader_price": 0.00017296007976219313,
    "opened": 1797524115.3332005
-  },
-  "6XhzSy3VTTkwqMUSQsStM3ncGy6ozcPnzLVmv4HZ64cC": {
-   "trader": "pointfarmcap",
-   "symbol": "STONKINU",
-   "tokens": 27654.419643730544,
-   "cost_usd": 8.0,
-   "entry_price": 0.0002892846822700782,
-   "trader_price": 0.00026521349975195996,
-   "opened": 1797555718.0595584
   }
  },
  "closed": [
@@ -2892,11 +2883,51 @@
    "proceeds": 0.2594194903239344,
    "pnl": 0.12117303698714532,
    "reason": "SELL"
+  },
+  {
+   "time": "2026-12-18 03:06:03",
+   "trader": "pointfarmcap",
+   "symbol": "SNIBBU",
+   "mint": "F6DxCAvktqoKKjQaHgs8AWzo8VRyemGq58TqKnZGzNgh",
+   "cost": 0.12755360826711495,
+   "proceeds": 0.24994763936981307,
+   "pnl": 0.12239403110269811,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-12-18 03:11:21",
+   "trader": "pointfarmcap",
+   "symbol": "STONKINU",
+   "mint": "6XhzSy3VTTkwqMUSQsStM3ncGy6ozcPnzLVmv4HZ64cC",
+   "cost": 1.9999999999998617,
+   "proceeds": 2.2858541102518344,
+   "pnl": 0.2858541102519727,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-12-18 03:11:21",
+   "trader": "pointfarmcap",
+   "symbol": "STONKINU",
+   "mint": "6XhzSy3VTTkwqMUSQsStM3ncGy6ozcPnzLVmv4HZ64cC",
+   "cost": 3.9999999999996323,
+   "proceeds": 4.351787961494109,
+   "pnl": 0.3517879614944768,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-12-18 03:11:21",
+   "trader": "pointfarmcap",
+   "symbol": "STONKINU",
+   "mint": "6XhzSy3VTTkwqMUSQsStM3ncGy6ozcPnzLVmv4HZ64cC",
+   "cost": 4.000000000000368,
+   "proceeds": 4.351787961494909,
+   "pnl": 0.3517879614945416,
+   "reason": "SELL"
   }
  ],
  "last_sig": {
   "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "33HsVnV8ZNPPjnJSsY1gHhjYtCi6rVG1SZnRP7tb3CyQ3DDMPSjZUas5NBgzBHkiaQ6scNuN5HyWy3bptWrpkjmR",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "37XvRwBtrQ5of91FDq31kLkeyVsaBs4q4oir3PvHb9o6GGjdjHkRkGaphdohRvCsa8K8gww6z23tCoJUPFJ7ji6D",
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "2J6Wxmnc4YcyP75Tf7hHHpEpwLgwEfeMswSXHCCrqq6ioBJmh91jf6r5RvV5tWCxHbRGsGzY36gEtqyxBa3hUmMW",
   "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "5zQSDUtWxZpJVkkcsVaG7PQGdUFZx7eBcymaw47FZobXTWjx1pHsHPHdzCY6gNKABU9sNJDdrDfcRuMNYhDf8Yn4"
  },
  "wants": {
@@ -2909,17 +2940,10 @@
   },
   "EYEtN5XiTr65cEevKDCDciJY3Fi6PikeoKgrkTfLeBhg": {
    "trader": "pointfarmcap",
-   "cum": 774.8409780001895,
-   "usd_sum": 774.8409780001895,
-   "tok_sum": 6191259.391087982,
+   "cum": 697.3568802002159,
+   "usd_sum": 697.3568802002159,
+   "tok_sum": 5572133.451979546,
    "since": 1797551370.8631244
-  },
-  "6XhzSy3VTTkwqMUSQsStM3ncGy6ozcPnzLVmv4HZ64cC": {
-   "trader": "pointfarmcap",
-   "cum": 4000.0000000000005,
-   "usd_sum": 4000.0000000000005,
-   "tok_sum": 10424951.897009,
-   "since": 1797555718.003975
   }
  }
 }
