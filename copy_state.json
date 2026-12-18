@@ -1,5 +1,5 @@
 {
- "cash": 129807.46236686515,
+ "cash": 129807.55037781066,
  "positions": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "trader": "pointfarmcap",
@@ -49,8 +49,8 @@
   "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": {
    "trader": "pointfarmcap",
    "symbol": "SKYNET",
-   "tokens": 2640.053467395704,
-   "cost_usd": 3.6668742629721844,
+   "tokens": 2599.108034584845,
+   "cost_usd": 3.6100035383392832,
    "entry_price": 0.00137505,
    "trader_price": 0.0013991517341503058,
    "opened": 1797345351.8464947
@@ -2963,12 +2963,42 @@
    "proceeds": 0.02963730910769248,
    "pnl": 0.010310792028882444,
    "reason": "SELL"
+  },
+  {
+   "time": "2026-12-18 13:04:46",
+   "trader": "pointfarmcap",
+   "symbol": "SKYNET",
+   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "cost": 0.018943115841443287,
+   "proceeds": 0.029337497558992214,
+   "pnl": 0.010394381717548928,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-12-18 13:06:11",
+   "trader": "pointfarmcap",
+   "symbol": "SKYNET",
+   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "cost": 0.01894311584144276,
+   "proceeds": 0.029337497558991395,
+   "pnl": 0.010394381717548636,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-12-18 13:28:39",
+   "trader": "pointfarmcap",
+   "symbol": "SKYNET",
+   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "cost": 0.01898449295001494,
+   "proceeds": 0.02933595040494113,
+   "pnl": 0.010351457454926188,
+   "reason": "SELL"
   }
  ],
  "last_sig": {
   "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "2LJTkL1YDHFcUqL5BUkPaqqeWc4SWhJbqCm7DFuBaCJ2nWi9gVKfzKteP1Zn4ngVqY8KcTHB5bTprsej4MaTgotn",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "4WbnL3s8mvZdKc62UJFAqsXtkoeaobiziC5pk2Ey4YagPKMTpaurtJfMR5PDN1osDX7gh9kEKoxQJAAWXLRVHjYL",
-  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "5JZQJ6ZjoN6nejF1vR9nXnxwQPtXpapHzcPsqZcmNpH2dWArMhLUfr8e24XYJbbq6CowWqxpuCK4uNCoEPhcb8Rb"
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "3PGtkg2D8hoVpGTtMyL3kiKen4MFJGYhb61LN7F882vYEhsPsFy47KaDwdYi6TPmDnLMnzW6PtabQwoNcuSTj7kf",
+  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "4CVrPbJjGcjuN2jfHumQMXbH5BdCjjRvqFfqi2iEGaP56yFx7LVMMvAv6wce4MtDAVa41NEDLKZGrQt4RKGRyirB"
  },
  "wants": {}
 }
