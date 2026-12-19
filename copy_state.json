@@ -3167,15 +3167,15 @@
  ],
  "last_sig": {
   "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "sXcwzCaSu9Mt6SjDPLZNDSpfA2HiimoJkh2P5nGGzbXnHrGmK22aUegknoVS49SVFbP3ieBBP4QuJVz99Dw9mpE",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "5EiS4htGKmgzrWgGyor42hQXxUECLJJNpzHKbQ6xvT8YGD3QDVezmRfdcx8MBjjov1EdvuUAjbURBMXKrZZC3wNg",
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "5UaNJHNA2Txt2HMq3V5hMDgKLGKGXqTNrFzqNUVY2grJwrFxfWRsrUSc6oG4wrF1KZPJYV6GmTzQ8i2VF5tz5BCK",
   "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "4YLuizd4eAkLNYG3VNwT1QDW15rJYFtX9698tHtfrxNsDXwNQDEF1g9E8x5qiKCuoKWKPq9GSQcsKoxM2owM64kP"
  },
  "wants": {
   "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": {
    "trader": "pointfarmcap",
-   "cum": 1000.0,
-   "usd_sum": 1000.0,
-   "tok_sum": 495272.5557609983,
+   "cum": 2000.0,
+   "usd_sum": 2000.0,
+   "tok_sum": 994076.9832240008,
    "since": 1797641295.8972037
   }
  }
