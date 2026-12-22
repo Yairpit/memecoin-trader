@@ -1,5 +1,5 @@
 {
- "cash": 129790.14322683086,
+ "cash": 129790.35070200507,
  "positions": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "trader": "pointfarmcap",
@@ -49,8 +49,8 @@
   "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": {
    "trader": "pointfarmcap",
    "symbol": "SKYNET",
-   "tokens": 6518.313364093614,
-   "cost_usd": 15.0,
+   "tokens": 6449.247593374116,
+   "cost_usd": 14.841065241432046,
    "entry_price": 0.0023012087885538137,
    "trader_price": 0.0013991517341503058,
    "opened": 1797345351.8464947
@@ -4063,20 +4063,52 @@
    "proceeds": 0.10362227603222075,
    "pnl": -0.044751346597453986,
    "reason": "SELL"
+  },
+  {
+   "time": "2026-12-22 11:55:24",
+   "trader": "pointfarmcap",
+   "symbol": "SKYNET",
+   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "cost": 0.03779784172027441,
+   "proceeds": 0.049354126523403014,
+   "pnl": 0.011556284803128605,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-12-22 11:55:26",
+   "trader": "pointfarmcap",
+   "symbol": "SKYNET",
+   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "cost": 0.03800141495884313,
+   "proceeds": 0.04961994009676665,
+   "pnl": 0.011618525137923524,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-12-22 11:55:26",
+   "trader": "pointfarmcap",
+   "symbol": "SKYNET",
+   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "cost": 0.0414530821803236,
+   "proceeds": 0.054126917559298694,
+   "pnl": 0.012673835378975096,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-12-22 12:21:52",
+   "trader": "pointfarmcap",
+   "symbol": "SKYNET",
+   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "cost": 0.041682419708510485,
+   "proceeds": 0.054374190053519435,
+   "pnl": 0.01269177034500895,
+   "reason": "SELL"
   }
  ],
  "last_sig": {
-  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "5QUijG6GEaFHesm1nyqDi1jPwddNh3mAwyF5shXpKU4n6kQjGy2p4XUCDRBW9Yz9KdVPuNUddXqXcmGyEjHjJHsg",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "3yqLnZUotY69i3so1VAyYxhQerK2SF1ArPW4LrzSv3eHXxcidj3pGguUQoHM9G2nPMa1g4Up6RMhag2WuXYChEiY",
+  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "3zxtvpE8hHs824tdj9tdDe9XetrTjCqje1PBacCZBX6QYccS5oUKe6FD9jRLuL9Fmvhaap74ASCJxArmiE77vDmt",
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "3pFMbAs6mWegE2Hjdo3tWCjH7YqAqqJdc2mGcQTU7omKtDDZ5G2ENExizkDaQ1zBJCkSeeoQQMurVHodHSZWrH5n",
   "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "5m5ccLsu9wTFgqY1kxi8rRdweWpBJHGceMsKArnWpdpTWTmf2B3UYgaSjkfhJRBXiMAN4mGNkH233qjyKxMUbSKu"
  },
- "wants": {
-  "HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump": {
-   "trader": "Rowdy",
-   "cum": 5554.999999999996,
-   "usd_sum": 5554.999999999996,
-   "tok_sum": 12361552.845802,
-   "since": 1797911372.1769521
-  }
- }
+ "wants": {}
 }
