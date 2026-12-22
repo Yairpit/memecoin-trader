@@ -1,5 +1,5 @@
 {
- "cash": 129783.00965354715,
+ "cash": 129776.00965354715,
  "positions": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "trader": "pointfarmcap",
@@ -85,9 +85,9 @@
   "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": {
    "trader": "Rowdy",
    "symbol": "Pilly",
-   "tokens": 20483.005829380698,
-   "cost_usd": 8.0,
-   "entry_price": 0.000386662,
+   "tokens": 36217.70026297711,
+   "cost_usd": 15.0,
+   "entry_price": 0.0004141621331858412,
    "trader_price": 0.00042649666675920926,
    "opened": 1797968019.9250703
   }
@@ -4235,8 +4235,8 @@
   }
  ],
  "last_sig": {
-  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "2NVNHgqBXaVWfBqFC5xBFcy1LjL3KPzGGDNStKQMgVz1CP3wymhWgfmuzxkCWJLwbarfgCTA16cRGZ9vEN4hhrbL",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "45xfkfsi32Ra9V9RTWt2v5TAVqe4Rhm4Kv1kb6ASC1vP3kTiobTGkuhdt65pjkRQaFJPF7218dhymPkDMfuAvh7m",
+  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "4xFFDV1bzLoV2WXE2LVeEWGJy17G9HqwCyF9fy9ckoZPrTsU4eXrgw9KCVrEFyuqNeSMX3PNqV9MtabyCtfHTjzi",
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "4hLhX21DqR7VwRq5214zmQv7F7orVAK1kbkQDG9cdB8wkAspK4137dqASHVNSDpjFvqduxw14dyQBp7qwzf972Lb",
   "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "5m5ccLsu9wTFgqY1kxi8rRdweWpBJHGceMsKArnWpdpTWTmf2B3UYgaSjkfhJRBXiMAN4mGNkH233qjyKxMUbSKu"
  },
  "wants": {
@@ -4249,9 +4249,9 @@
   },
   "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": {
    "trader": "Rowdy",
-   "cum": 6666.0,
-   "usd_sum": 6666.0,
-   "tok_sum": 15629664.941235,
+   "cum": 11110.0,
+   "usd_sum": 11110.0,
+   "tok_sum": 24939914.454796,
    "since": 1797968019.8847744
   },
   "24vweWG3BBY1Bn8EyVRF34q9vKdaHP5eSuvFV18dyixu": {
