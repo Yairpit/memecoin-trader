@@ -4235,24 +4235,9 @@
   }
  ],
  "last_sig": {
-  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "YL2DDKjYk7Y6zMstLZBmHcHJQkeFC7RRf1dBjCpdsqXgep2GZh8yY4uaTZ8si363Y5pRGDEap96xuEjPyyjtLto",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "aA7K1AhRGq9e5m6jDuwp6T6Gx5vVSKaaumVfszW4bmUZktqrnRKgqUeZ9YF1qCkCgLEceSL3zz7fS9x8wPYftKc",
+  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "2vvFhE8ryo5Kt4g2sBkTVGrEqFmtL3H5vZoMgGWhnExL624AvP5HteTn1Y2sZ7JjWb5LPZm1a7V3dVbG5SMSRdDq",
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "57baw7TXKQdH6G9vU9YEyH3Xr8BRYjoaPvw7hAHmB1JKH46ruJ1cgwuNQxJSZBJ5gTUtSH6WnxCNrGP7hS75oxHu",
   "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "5m5ccLsu9wTFgqY1kxi8rRdweWpBJHGceMsKArnWpdpTWTmf2B3UYgaSjkfhJRBXiMAN4mGNkH233qjyKxMUbSKu"
  },
- "wants": {
-  "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": {
-   "trader": "Rowdy",
-   "cum": 11110.0,
-   "usd_sum": 11110.0,
-   "tok_sum": 24939914.454796,
-   "since": 1797968019.8847744
-  },
-  "24vweWG3BBY1Bn8EyVRF34q9vKdaHP5eSuvFV18dyixu": {
-   "trader": "Rowdy",
-   "cum": 1111.0,
-   "usd_sum": 1111.0,
-   "tok_sum": 20910943.632131,
-   "since": 1797972643.7749307
-  }
- }
+ "wants": {}
 }
