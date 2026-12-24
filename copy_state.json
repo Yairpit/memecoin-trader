@@ -1,5 +1,5 @@
 {
- "cash": 129770.00279359164,
+ "cash": 129777.57804779225,
  "positions": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "trader": "pointfarmcap",
@@ -54,15 +54,6 @@
    "entry_price": 0.0023012087885538137,
    "trader_price": 0.0013991517341503058,
    "opened": 1797345351.8464947
-  },
-  "BwgcBr42Zw5GsYQTiepwTng1pU2FRDK9oMvgj3tipump": {
-   "trader": "trader3",
-   "symbol": "murph",
-   "tokens": 54104.42153355977,
-   "cost_usd": 4.0,
-   "entry_price": 7.31918e-05,
-   "trader_price": 8.397918973453185e-05,
-   "opened": 1797453441.1406312
   },
   "9PDVj6rGiFxQkHG1qLqZAXbfuzPCG8o9otNaL9Mfzo5P": {
    "trader": "pointfarmcap",
@@ -4252,12 +4243,22 @@
    "proceeds": 6.918223147021577,
    "pnl": -1.0817768529784226,
    "reason": "SELL"
+  },
+  {
+   "time": "2026-12-24 22:03:08",
+   "trader": "trader3",
+   "symbol": "murph",
+   "mint": "BwgcBr42Zw5GsYQTiepwTng1pU2FRDK9oMvgj3tipump",
+   "cost": 4.0,
+   "proceeds": 7.575254200607172,
+   "pnl": 3.575254200607172,
+   "reason": "SELL"
   }
  ],
  "last_sig": {
-  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "3ELiuYSWRPLwhYj4eJLNkQ5iPbnU9t8iqRnPvQzk3698wXp4rxfhaKUcEgAdj5aTrAdHekAaedbZ6GsnVg8UHU9P",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "rmdQjpSSfEtrsTgt91GdzKwPed9qJSVg6Z1jBP1GS8sbnhjqbHMY5dsCGSqFSKevBTmH75Woeu95mSgs7oy3hFm",
-  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "4aHD7kcwiSBodbvZHq6MnPeL5W22GwagVS5ednWsddyHRn9BRJgwSp3W6QEHLMKKDdzAAYtjnnUU3SFENKRgtmsP"
+  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "4JHkm3erSkqYQ4wAoiQdb7PmebYvd3uPwSxptFA447BAEhDyjdneQ5xLPZfb3CFr71NvoEhMJzwcybLBj38oV9bT",
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "2Ktso7siAVpzHj9NZuUz2dGtWb3dKN7UtbFzjGLUYTNNYvFSDSzJdiNGycusU5ACRFKeroVK886XJsRmfXNq6xT5",
+  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "W9WbWqpxJpYPN5A93ZPjzkrEBCG92x1hyYKQQk9zFyvvj1fm6e2QkQmQhzWPJh3m5XXtFqZTkyC3ifu3H1W9HCs"
  },
  "wants": {}
 }
