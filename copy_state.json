@@ -1,5 +1,5 @@
 {
- "cash": 129773.57804779225,
+ "cash": 129773.52463721453,
  "positions": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "trader": "pointfarmcap",
@@ -49,8 +49,8 @@
   "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": {
    "trader": "pointfarmcap",
    "symbol": "SKYNET",
-   "tokens": 6214.28835817564,
-   "cost_usd": 14.300374984441435,
+   "tokens": 6136.5625979956985,
+   "cost_usd": 14.121511782018327,
    "entry_price": 0.0023012087885538137,
    "trader_price": 0.0013991517341503058,
    "opened": 1797345351.8464947
@@ -73,15 +73,6 @@
    "trader_price": 0.00042649666675920926,
    "opened": 1797968019.9250703
   },
-  "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC": {
-   "trader": "Rowdy",
-   "symbol": "PLAY",
-   "tokens": 30186.669363495857,
-   "cost_usd": 13.0,
-   "entry_price": 0.00043065367177343,
-   "trader_price": 0.0004377637544678239,
-   "opened": 1798054857.9556437
-  },
   "BwgcBr42Zw5GsYQTiepwTng1pU2FRDK9oMvgj3tipump": {
    "trader": "trader3",
    "symbol": "murph",
@@ -90,6 +81,15 @@
    "entry_price": 0.00019683300000000002,
    "trader_price": 0.00022484357942135526,
    "opened": 1798150207.7916684
+  },
+  "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": {
+   "trader": "Rowdy",
+   "symbol": "TAPP",
+   "tokens": 8090.614886731391,
+   "cost_usd": 8.0,
+   "entry_price": 0.000978912,
+   "trader_price": 0.000989605985591145,
+   "opened": 1798226084.377117
   }
  },
  "closed": [
@@ -4262,27 +4262,90 @@
    "proceeds": 7.575254200607172,
    "pnl": 3.575254200607172,
    "reason": "SELL"
+  },
+  {
+   "time": "2026-12-25 18:57:01",
+   "trader": "pointfarmcap",
+   "symbol": "SKYNET",
+   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "cost": 0.02935029738397177,
+   "proceeds": 0.05913310343094572,
+   "pnl": 0.029782806046973954,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-12-25 18:57:01",
+   "trader": "pointfarmcap",
+   "symbol": "SKYNET",
+   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "cost": 0.029790283497028076,
+   "proceeds": 0.06001955933260711,
+   "pnl": 0.030229275835579033,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-12-25 18:57:01",
+   "trader": "pointfarmcap",
+   "symbol": "SKYNET",
+   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "cost": 0.029681637607480327,
+   "proceeds": 0.059800666537759915,
+   "pnl": 0.03011902893027959,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-12-25 18:57:01",
+   "trader": "pointfarmcap",
+   "symbol": "SKYNET",
+   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "cost": 0.03002543868015506,
+   "proceeds": 0.06049333496711788,
+   "pnl": 0.030467896286962823,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-12-25 18:57:02",
+   "trader": "pointfarmcap",
+   "symbol": "SKYNET",
+   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "cost": 0.029712127931295084,
+   "proceeds": 0.05986209649358604,
+   "pnl": 0.030149968562290953,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-12-25 18:57:02",
+   "trader": "pointfarmcap",
+   "symbol": "SKYNET",
+   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "cost": 0.030303417323175708,
+   "proceeds": 0.06105338857183231,
+   "pnl": 0.030749971248656603,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-12-25 19:14:44",
+   "trader": "Rowdy",
+   "symbol": "PLAY",
+   "mint": "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC",
+   "cost": 13.0,
+   "proceeds": 7.586227272941519,
+   "pnl": -5.413772727058481,
+   "reason": "SELL"
   }
  ],
  "last_sig": {
-  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "4wy6P7FGQiDBKWwA7zavqh66K1kNXR5MnL6kNfBQt3mdmd7ATAnxG4fcst1nK3LA96V9BHLXMjkV47KVB5xmne8S",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "5vszb1yNNXHKXtyzFASEMjUWk1w2fAWpHXe4F7SriQNUNKWoso3U5uGFrAw8Ge54tY2Hmgs6ok514uk5SZXKrtNE",
-  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "2qiGN2DU4Wi59eBw9AY7vhpnBJox7S4Q6tX1ddVjBcFeRg1KUVqEXjureHpB57BjKzLaTDXnagBJvUQc72FbxERH"
+  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "4JahQ4usX75tAVb4Q63jpybqZsnanCL5iYTZAAeVibiSbLFMMGouepAeV6akzPkZ2q7ddwY2VDzES6xewYpWCgpz",
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "gMiLVpgyyr1ptaWmtbsR9xvSSKrs1eakc7dp7N8tEG1jUviyGMh7YyMGdJAdHvU4PFv94ccxoowq9zVf9JrTAP6",
+  "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "2ppWJtSKuzq4Fmvbyqu7ypz6mMiSznc3c8m4CTvZbzPRfkztJr6N7RGQUHVuC5rbcLSc2zF2fTEKscjjwVKts9xq"
  },
  "wants": {
-  "CuPF4UMptRc1fHV7wPNPPBrBVDhosEad8dnmNsR7nZko": {
+  "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": {
    "trader": "Rowdy",
-   "cum": 4443.999999,
-   "usd_sum": 4443.999999,
-   "tok_sum": 16519329.20055,
-   "since": 1798183757.5158582
-  },
-  "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": {
-   "trader": "Rowdy",
-   "cum": 5166.50000000175,
-   "usd_sum": 5166.50000000175,
-   "tok_sum": 2212641.246956,
-   "since": 1798186639.7494154
+   "cum": 6666.0,
+   "usd_sum": 6666.0,
+   "tok_sum": 6736014.228954,
+   "since": 1798225788.138556
   }
  }
 }
