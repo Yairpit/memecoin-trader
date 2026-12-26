@@ -1,5 +1,5 @@
 {
- "cash": 129780.76272189646,
+ "cash": 129786.66222430528,
  "positions": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "trader": "pointfarmcap",
@@ -67,8 +67,8 @@
   "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": {
    "trader": "Rowdy",
    "symbol": "Pilly",
-   "tokens": 36217.70026297711,
-   "cost_usd": 15.0,
+   "tokens": 26819.818668688014,
+   "cost_usd": 11.107753311481273,
    "entry_price": 0.0004141621331858412,
    "trader_price": 0.00042649666675920926,
    "opened": 1797968019.9250703
@@ -4443,20 +4443,22 @@
    "proceeds": 0.05119417105032144,
    "pnl": 0.026198485287279506,
    "reason": "SELL"
+  },
+  {
+   "time": "2026-12-26 06:53:58",
+   "trader": "Rowdy",
+   "symbol": "Pilly",
+   "mint": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
+   "cost": 3.892246688518726,
+   "proceeds": 5.899502408818767,
+   "pnl": 2.007255720300041,
+   "reason": "SELL"
   }
  ],
  "last_sig": {
-  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "3y3gkKBVr8aCUhRDb7kz7st9yF4wwRejZbjWmMQrgKBzG7sWiyJJVddM7p83fsJ3HyNVpSd6FogTR41eNLYukvzR",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "4bx3zp5pkiWdWhoy46MxYszuic8V5sK2rBdAe3hjvSAEoXqgE9RnuF9oX3asM9zFZm15JaxvSp6MeQYAHbfVQnhF",
+  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "28Dbjjvehp2SJVtFp1iRZXTSVJL5JG1Ere1hV1kcYxP53GHGPm6hVYZHp8a1o13xXfpYnzKarSTizQq9qj44NX5H",
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "3pooZsyPUc3jhiiWPDVu9qJgSyDbnhWwhVPXx257kFJw11JMXhpkwfQHQBrgDKDLsJ9MLtSPMKNvqk5Xf42CptBh",
   "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "2ppWJtSKuzq4Fmvbyqu7ypz6mMiSznc3c8m4CTvZbzPRfkztJr6N7RGQUHVuC5rbcLSc2zF2fTEKscjjwVKts9xq"
  },
- "wants": {
-  "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": {
-   "trader": "pointfarmcap",
-   "cum": 3032.57039,
-   "usd_sum": 3032.57039,
-   "tok_sum": 607766.8498229906,
-   "since": 1798233825.920094
-  }
- }
+ "wants": {}
 }
