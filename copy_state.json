@@ -1,5 +1,5 @@
 {
- "cash": 129787.41874285697,
+ "cash": 129787.60931344138,
  "positions": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "trader": "pointfarmcap",
@@ -49,8 +49,8 @@
   "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": {
    "trader": "pointfarmcap",
    "symbol": "SKYNET",
-   "tokens": 5797.036586790605,
-   "cost_usd": 13.340191541090542,
+   "tokens": 5743.773037391274,
+   "cost_usd": 13.217620993103235,
    "entry_price": 0.0023012087885538137,
    "trader_price": 0.0013991517341503058,
    "opened": 1797345351.8464947
@@ -4553,11 +4553,51 @@
    "proceeds": 0.08035196768257426,
    "pnl": 0.026521683654134175,
    "reason": "SELL"
+  },
+  {
+   "time": "2026-12-27 19:02:41",
+   "trader": "pointfarmcap",
+   "symbol": "SKYNET",
+   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "cost": 0.025548762309663724,
+   "proceeds": 0.04137751583447125,
+   "pnl": 0.015828753524807528,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-12-27 19:16:24",
+   "trader": "pointfarmcap",
+   "symbol": "SKYNET",
+   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "cost": 0.03207511308611093,
+   "proceeds": 0.04948442767579796,
+   "pnl": 0.017409314589687024,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-12-27 19:17:15",
+   "trader": "pointfarmcap",
+   "symbol": "SKYNET",
+   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "cost": 0.03239994997049021,
+   "proceeds": 0.04998557531846858,
+   "pnl": 0.01758562534797837,
+   "reason": "SELL"
+  },
+  {
+   "time": "2026-12-27 19:43:08",
+   "trader": "pointfarmcap",
+   "symbol": "SKYNET",
+   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "cost": 0.03254672262104411,
+   "proceeds": 0.04972306558605675,
+   "pnl": 0.017176342965012636,
+   "reason": "SELL"
   }
  ],
  "last_sig": {
-  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "2FPhSYF65JjFJCPuCJoA7zHmnXhJQqc9yoiFMBRvVH6FsVg8MawWGADKbmJiPGG5NyJiATvZTbB7Q5hmyMQeZeKJ",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "3tNJL2Pa2sqCqTAcNKkjLHvtwH81j9Aa9DN7HDA4twEPqZ1zUqpSZ92YdNYZpVD4K1fFRwYSBRYhFTVZDPpFKzoD",
+  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "4ccKEyYvtFMRtzSJC2wrEhE9Dw53ykL9CfALqM384M9PxY9RA3kntPdAEGgZgYqLw7U19j92SgmU9JtXJBsqyJ8F",
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "5VbKe6ALhFvPZ4JCgF4Qjzoftpvr9tN8JN4JL1h19gdpKeNZ1BRCwgrsK3RVE73dQCKtQC4Dz9tqbqfFE1WLvHS6",
   "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "5eieQdu5uYNcFUtZsiZRZXmn1fRDoCXr8A8b6GgAMZTJnrd1yC5Aofoa8Hp8DLhPcZS45ThHqDHSVAiH2JLo8NBt"
  },
  "wants": {}
