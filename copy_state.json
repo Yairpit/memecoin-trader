@@ -1,5 +1,5 @@
 {
- "cash": 129787.60931344138,
+ "cash": 129785.32034542893,
  "positions": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "trader": "pointfarmcap",
@@ -4593,10 +4593,20 @@
    "proceeds": 0.04972306558605675,
    "pnl": 0.017176342965012636,
    "reason": "SELL"
+  },
+  {
+   "time": "2026-12-28 05:57:19",
+   "trader": "Rowdy",
+   "symbol": "SI",
+   "mint": "9TeVGzDo5pUp6oDcA2ufrSN5CytwoJcdvKiAoCbepump",
+   "cost": 8.0,
+   "proceeds": 5.711031987543506,
+   "pnl": -2.288968012456494,
+   "reason": "SELL"
   }
  ],
  "last_sig": {
-  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "9V8pkAyEMmsyTP5sKBDKFLXjGY5CsTNYHsvDo9yJAJbbxj3wdVrrxWN8ntJDnaTG6fvm99mJVFNYvpYcRRG4441",
+  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "2FPkuHyykBGMWKCVyDa4E382Uety1LrQoA1Q8joDXD3rmoCbEaRFghj5xUGxkVosT8ohNaodzPky6dEBpvX9KwjT",
   "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "63nT8BhkPcUscRhEFVHATQkGTUpZoi9i4U4MF8vpEzYAfRkYeDTqoo4TdB98UWAgMFkqqug5Gts9kbWdDeVwHKbr",
   "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "5eieQdu5uYNcFUtZsiZRZXmn1fRDoCXr8A8b6GgAMZTJnrd1yC5Aofoa8Hp8DLhPcZS45ThHqDHSVAiH2JLo8NBt"
  },
