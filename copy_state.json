@@ -5215,17 +5215,9 @@
   }
  ],
  "last_sig": {
-  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "531tzCZYNXW88asnz6UARLDLcMnqCTFDmX428MyVYv3WDG4FNJyAG69exzMdSv6ET1KygszBDzwArpEVHv5gAfqu",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "38mavjL68gR5YF2kY8ckrGZw7kRAoxoei4rQhsTqaEAENd8tpjSZKMMW6CKfLZMRgksb7Ey3JQzu9CC56MkUaVq1",
+  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "4N3BGXBLHXVBYsqFny1U3pSuPZpEwGY9qV8xjw6A7yqpFKZkkoF9WJpobJU5tK8qskZ7cuD3jqnUn9NBai8b3uUA",
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "3UJMgRGcVdbzr2XGTdWkL2Sisg7TYKnBxJz1E81EeyuRvwHaDgWHzS26yGSQNJuUikViZ21wAiEPQp3sTueCGNb",
   "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "2t11fUHmtiLVLounspSDxA3QfiWwMWpZ93ocd2akicFPMn1HUqBuLS8C3duYQriYMrX2C5Uh5ueuyrDJVdCXqR7H"
  },
- "wants": {
-  "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": {
-   "trader": "pointfarmcap",
-   "cum": 9652.296447906405,
-   "usd_sum": 9652.296447906405,
-   "tok_sum": 3414859.6584859677,
-   "since": 1798550061.7916524
-  }
- }
+ "wants": {}
 }
