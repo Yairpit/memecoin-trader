@@ -1,5 +1,5 @@
 {
- "cash": 129781.32034542893,
+ "cash": 129782.25325927474,
  "positions": {
   "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx": {
    "trader": "pointfarmcap",
@@ -85,8 +85,8 @@
   "6gnB2H2hbTVvKUWCzNuqjWY8Rod6EVBmfHi7YxZpTWa7": {
    "trader": "pointfarmcap",
    "symbol": "MEOWNERO",
-   "tokens": 22925.82107438734,
-   "cost_usd": 4.0,
+   "tokens": 17194.36580579078,
+   "cost_usd": 3.000000000000049,
    "entry_price": 0.00017273100000000002,
    "trader_price": 0.00019124877166708988,
    "opened": 1798498660.7221594
@@ -4612,27 +4612,44 @@
    "proceeds": 5.711031987543506,
    "pnl": -2.288968012456494,
    "reason": "SELL"
+  },
+  {
+   "time": "2026-12-29 00:02:51",
+   "trader": "pointfarmcap",
+   "symbol": "MEOWNERO",
+   "mint": "6gnB2H2hbTVvKUWCzNuqjWY8Rod6EVBmfHi7YxZpTWa7",
+   "cost": 0.9999999999999514,
+   "proceeds": 0.9329138458064399,
+   "pnl": -0.0670861541935115,
+   "reason": "SELL"
   }
  ],
  "last_sig": {
-  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "58VngsZc6n3vyX1b6Nd9hwDuq6u9Jc3Jiz7PNoPtUrQPxybEnNzcQwxW1wrEV9UbLDNDsbq84kiypq71YxQgf1mH",
-  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "36TV2hBchAYFnMEXQG18pmSTv2X69USpCDNFX2t2DTRphiC8W5YZ8aEU1zgETonzzXh1wsE2CDiWmzaQFme4aTbz",
+  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "3xfaGVZRBsVRwTBzFxDPLcNYcJP12ybi5Tq7VRVygaiCoALQQ124erEq4SBVpaNHfw3MuA3PySK95944qyHyNwRu",
+  "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "3miSZrEjVDnp78TZUT2CzK2XtvHsYLvF8VpBhoFAqTJSALHNPSxzDdoxK7ubJMgCZqMdNzMHQfRbjp5FZPZz78gz",
   "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "2t11fUHmtiLVLounspSDxA3QfiWwMWpZ93ocd2akicFPMn1HUqBuLS8C3duYQriYMrX2C5Uh5ueuyrDJVdCXqR7H"
  },
  "wants": {
-  "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": {
-   "trader": "pointfarmcap",
-   "cum": 3000.0,
-   "usd_sum": 3000.0,
-   "tok_sum": 862309.1604299992,
-   "since": 1798480890.935588
-  },
   "6gnB2H2hbTVvKUWCzNuqjWY8Rod6EVBmfHi7YxZpTWa7": {
+   "trader": "pointfarmcap",
+   "cum": 750.0000000000122,
+   "usd_sum": 750.0000000000122,
+   "tok_sum": 3921593.8144980636,
+   "since": 1798498660.6756961
+  },
+  "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": {
+   "trader": "Rowdy",
+   "cum": 5555.0,
+   "usd_sum": 5555.0,
+   "tok_sum": 5004984.820630997,
+   "since": 1798501233.7976213
+  },
+  "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": {
    "trader": "pointfarmcap",
    "cum": 1000.0,
    "usd_sum": 1000.0,
-   "tok_sum": 5228791.752664,
-   "since": 1798498660.6756961
+   "tok_sum": 292559.5781270042,
+   "since": 1798503147.25337
   }
  }
 }
