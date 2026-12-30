@@ -5215,17 +5215,24 @@
   }
  ],
  "last_sig": {
-  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "1GFJCpS4EeGtDQtWQzBTEYJX9vQ2uTZ1p2m95msUWWTegoswqoXviskMTuxVmkzuCF5xsj98UvVLQcq5UirwiiY",
+  "CzU8MaRcwvwUoNkwJFLbvtFWJugcEXAhDDQqNFE4ybb7": "35F7x1YhykxJPJfNvysz33FeLCSCnbVZQQLpdchJWFXp8DzpUMazgEehbxHrL4kVfsBDvuoeH9C6tzhdRGMbmZQS",
   "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": "5EHctNhouQEMrcJUE8d73qYeyNoWdpVqoPTCKTaMpPY9DF4ReEMsZMK7fdvbZGvcGpCm3p1UZqWPFUPNzeTznFLj",
   "83b2LMf12aLec92kur3duRA8VvUkLaXUtML31aCcZNCM": "tGnsqDWBdrPZDHTqrramznFdPNQk4wgYT6F94UT99AxNhrPyYWtUwseFULRUMctyMVnBA9dbQqcwPsUspW1kn5u"
  },
  "wants": {
   "SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump": {
    "trader": "Rowdy",
+   "cum": 2222.0,
+   "usd_sum": 2222.0,
+   "tok_sum": 6655202.217189,
+   "since": 1798621805.9558132
+  },
+  "2BK97foTcR57c1io3QKMvydzFYFoKyNgQmWxVEXgETCH": {
+   "trader": "Rowdy",
    "cum": 4444.0,
    "usd_sum": 4444.0,
-   "tok_sum": 13310404.434378,
-   "since": 1798621805.9558132
+   "tok_sum": 14004022.117474,
+   "since": 1798622037.6392393
   }
  }
 }
